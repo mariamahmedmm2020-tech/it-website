@@ -1,0 +1,338 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* Background Image - حطي صورتك هنا */
+body {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), 
+                url('download\ \(7\).jpg') no-repeat center center fixed;
+    min-height:  700px
+}
+
+/* Header */
+.header {
+    background: linear-gradient(rgba(0, 0, 0, 0.671), rgba(63, 27, 7, 0.814));
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 1rem 0;
+}
+
+.navbar .nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo h2 {
+    color: #f4661f;
+    font-weight: 700;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #e3751b;
+}
+
+.nav-menu a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background:linear-gradient(45deg, #ee7c7c, #ea3e5b);
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: rgb(255, 255, 254);
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+/* Main Content */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: rgb(121, 20, 20);
+    
+}
+
+.hero-title {
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-subtitle {
+    font-size: clamp(1.2rem, 3vw, 2rem);
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* Content Box - الـ Box الشفاف */
+.content-box {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 4rem 3rem;
+    margin: 5rem auto;
+    max-width: 900px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+.article-header h2 {
+    font-size: 2.5rem;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.divider {
+    width: 180px;
+    height: 3px;
+    background: #001b86;
+    margin: 0 auto 3rem;
+}
+
+/* Article Content */
+.article-content {
+    color: rgb(247, 243, 243);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.article-content p {
+    margin-bottom: 2rem;
+}
+
+.highlight {
+    color: #031798;
+    font-weight: 600;
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+    margin: 4rem 0;
+    text-align: center;
+}
+
+.stat-item h3 {
+    font-size: 2.5rem;
+    color: rgb(146, 46, 4);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.stat-item p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* Features List */
+.features-list {
+    list-style: none;
+    margin: 2rem 0;
+}
+
+.features-list li {
+    padding: 1rem 0;
+    font-size: 1.2rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.features-list li:last-child {
+    border-bottom: none;
+}
+
+/* Quote */
+.quote {
+    background: rgba(242, 42, 15, 0.727);
+    border-left: 4px solid #fff707;
+    padding: 2rem;
+    margin: 3rem 0;
+    font-style: italic;
+    font-size: 1.3rem;
+    text-align: center;
+
+}
+
+/* CTA */
+.cta-section {
+    text-align: center;
+    margin-top: 4rem;
+    padding-top: 3rem;
+    border-top: 1px solid rgba(238, 227, 9, 0.801);
+}
+
+.cta-section h3 {
+    color: rgb(129, 4, 4);
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background: linear-gradient(45deg, #e37f1b, #f01539);
+    color: white;
+    padding: 1rem 3rem;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(248, 108, 15, 0.889);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+}
+
+/* Footer */
+.footer {
+    background: rgba(238, 89, 15, 0.8);
+    color: rgb(3, 3, 3);
+    text-align: center;
+    padding: 2rem;
+    margin-top: 5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background: rgba(33, 32, 32, 0.775);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        padding: 2rem 0;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .content-box {
+        margin: 2rem 1rem;
+        padding: 2rem 1.5rem;
+    }
+    
+    .hero-title {
+        margin-top: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+body {
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200vw;
+    height: 110vh;
+    background: linear-gradient(rgba(244, 116, 18, 0.763), rgba(244, 176, 29, 0.6)), 
+                url('download\ \(7\).jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    z-index: -1;
+}
+
+/* Responsive fixes */
+@media (max-width: 1000px) {
+    body::before {
+        background-position: center 50%;
+    }
+}
+
+@media (max-width: 768px) {
+    body::before {
+        background-position: center top;
+        background-attachment: scroll;
+    }
+}
+
+@media (max-width: 380px) {
+    body::before {
+        background-size: 100%;
+        background-position: center 0%;
+    }
+}
